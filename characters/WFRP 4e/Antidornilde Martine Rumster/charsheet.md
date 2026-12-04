@@ -13,10 +13,11 @@
 - Party short-term ambition: `Convince the Lawyers we have Kastelle`
 - Party long-term ambition: `Get filthy stinking rich`
 
-## Spent/Total XP: 395/420
+## Spent/Total XP: 430/435
 | Cost | Bef | Aft | Name
 |------|-----|-----|------
 |  125 |   0 |   5 | Ag
+|   25 |   0 |   1 | T
 |------|-----|-----|------
 |   20 |   3 |   5 | Endurance
 |   50 |   0 |   5 | Gossip
@@ -33,7 +34,7 @@
 | WS  | 17 |    |    |    | 17 |
 | BS  | 44 |    |    |    | 44 |
 | S   | 24 |    |    | +5 | 29 |
-|^T   | 37 |    |  3 |    | 40 |
+|^T   | 37 |    |  4 |    | 41 |
 |^I   | 38 |    |  2 |    | 40 |
 |!Ag  | 39 | +5 |  5 |    | 49 |
 | Dex | 39 |    |    | -5 | 34 |
@@ -62,7 +63,7 @@
 |!C | Cool                  |  5 | WP  | 51 |
 |!C | Dodge                 | 10 | Ag  | 59 |
 |   | Drive                 |    | Ag  |    |
-|!C | Endurance             |  5 | T   | 45 |
+|!C | Endurance             |  5 | T   | 46 |
 |   | Gamble                |    | Int |    |
 |!C | Gossip                |  5 | Fel | 51 |
 |   | Haggle                |    | Fel |    |
@@ -175,9 +176,9 @@
 
 ## Exp Planning
 ### Middenballer (Current Career)
-#### Rank 1->2, Minimum: 125
+#### Rank 1->2, Minimum: 100
 - Attributes: 125
-    - T                  |  3-> 5 |  50
+    - T                  |  4-> 5 |  25
     - I                  |  2-> 5 |  75
 - Skills: 0
 - Talents: 0
