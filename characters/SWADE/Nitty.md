@@ -83,7 +83,7 @@ Weapons
 - Spear
 - Crossbow, Light
 
-Gear ($150.8)
+Gear ($1150.8)
 - Jacket
 - Light Leggings
 - Light Cap
@@ -93,3 +93,22 @@ Gear ($150.8)
 - Mirror, small steel
 
 Lore
+
+# Future Advances
+N01 - New Powers (Protection, Relief)
+N02 - Strength d8
+N03 - Arcane Armor (Medium)
+S04 - Spirit d10
+S05 - Faith d10 + Fighting d8
+S06 - Eldritch Knight
+S07 - 
+V08 - Favored Powers (Druid)
+V09 - Eldritch Knight II
+V10 - Strength d10
+V11 - Arcane Armor (Heavy)
+H12 - Divine Mastery (Druid)
+H13 - Spirit d12
+H14 - Faith d12 + Fighting d10
+H15 - Eldritch Knight III
+L16 - 
+L+
